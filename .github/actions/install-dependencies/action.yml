@@ -11,7 +11,7 @@ runs:
         sudo apt-get install -y clang-19 clang-tools-19 ca-certificates perl python3-minimal nlohmann-json3-dev libev-dev pkgconf libtls-dev libssl-dev libstdc++-13-dev ccache unixodbc-dev
 
     - name: Set up ccache
-      uses: hendrikmuhs/ccache-action@dbeefd73e8e2ffc1bbc412570072735eb4db3607 # v1.2.25
+      uses: hendrikmuhs/ccache-action@e91f31892a1d1b8c44424b1a94c0b7f52d337168 # v1.2.26
 
     - name: Set package versions
       shell: bash
