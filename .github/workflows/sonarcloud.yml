@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       BUILD_WRAPPER_OUT_DIR: build_wrapper_output_directory
-      CC: clang-18
-      CXX: clang++-18
+      CC: clang-19
+      CXX: clang++-19
     steps:
       - name: Check out code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate compilation database
         run: |
-          cmake -B build -DCMAKE_CXX_COMPILER=clang++
+          cmake -B build -DCMAKE_CXX_COMPILER=clang++-19
           cmake --build build -j $(nproc)
 
       - name: Run sonar-scanner
